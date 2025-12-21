@@ -40,8 +40,8 @@ git --version
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/Folakunmi21/marketing-campaign-ml.git
-cd marketing-campaign-ml
+git clone https://github.com/Folakunmi21/marketing-campaign-predictor.git
+cd marketing-campaign-predictor
 ```
 
 **2. Create & activate environment**
